@@ -48,42 +48,96 @@ margin: 40px auto;
  padding: 20px 30px;
 letter-spacing: 0.3px;
 }
-/* Адаптация под телефон */
+/* ===== МОБИЛЬНАЯ ВЕРСИЯ ===== */
+
 @media (max-width: 600px) {
 
+    * {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        min-height: 100%;
+        margin: 0;
+        padding: 0;
+        overflow-x: hidden;
+    }
+
     body {
-        padding: 10px;
-    }
-
-    #first {
-        font-size: 28px;
-        text-align: center;
-    }
-
-    #hb {
-        width: 90%;
         height: auto;
+        background-color: #FEB7C9;
+        padding: 15px 12px 35px;
+    }
+
+    /* Фотографии */
+
+    #first,
+    #hb,
+    #second {
         float: none;
         display: block;
-        margin: 15px auto;
+
+        width: 100%;
+        max-width: 340px;
+        height: auto;
+
+        margin: 20px auto;
+        border-radius: 12px;
+
+        animation: appear 1.5s ease forwards;
     }
+
+    /* Заголовок */
 
     #happy {
-        width: 90%;
-        max-width: 100%;
-        box-sizing: border-box;
-        font-size: 17px;
-        line-height: 1.6;
-        padding: 15px;
-        margin: 25px auto;
+        width: 100%;
+        margin: 35px auto 20px;
+        padding: 0 5px;
+
+        font-family: Georgia, serif;
+        font-size: 30px;
+        line-height: 1.25;
+        font-weight: normal;
+
         text-align: center;
+        color: #654454;
+
+        animation: appear 2s ease forwards;
     }
 
-    #happy h2 {
-        font-size: 25px;
+    /* Основной текст */
+
+    #happy2 {
+        width: 100%;
+        max-width: 450px;
+
+        margin: 20px auto;
+        padding: 15px 12px;
+
+        font-family: Georgia, serif;
+        font-size: 17px;
+        font-weight: normal;
+        line-height: 1.7;
+
+        letter-spacing: 0.2px;
+        text-align: center;
+
+        color: #654454;
     }
 
-    #happy h3 {
-        font-size: 20px;
+    #happy2 p {
+        margin-bottom: 22px;
+    }
+
+    #happy2 h2 {
+        margin-top: 30px;
+
+        font-family: Georgia, serif;
+        font-size: 24px;
+        font-weight: normal;
+
+        text-align: center;
+        color: #654454;
     }
 }
