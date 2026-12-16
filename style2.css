@@ -72,17 +72,23 @@ letter-spacing: 0.3px;
 
     /* Фотографии */
 
-    #first,
-    #hb,
-    #second {
-        float: left;
-        
+    #first
+     { margin-left:0px; margin:0px;
+        width:200px; height:250px
+        border-radius: 12px;
 
-        width: 100%;
-        max-width: 340px;
-        height: auto;
+        animation: appear 1.5s ease forwards;
+    }
+     #hb
+     { margin-left:0px; margin:0px;
+        width:200px; height:250px
+        border-radius: 12px;
 
-        margin: 20px auto;
+        animation: appear 1.5s ease forwards;
+    }
+     #second
+     { margin-left:0px; margin:0px;
+        width:200px; height:250px
         border-radius: 12px;
 
         animation: appear 1.5s ease forwards;
