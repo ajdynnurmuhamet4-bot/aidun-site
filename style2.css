@@ -75,8 +75,8 @@ letter-spacing: 0.3px;
     #first,
     #hb,
     #second {
-        float: none;
-        display: block;
+        float: left;
+        
 
         width: 100%;
         max-width: 340px;
