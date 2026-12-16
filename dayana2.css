@@ -1,0 +1,89 @@
+* {
+    margin: 0px; padding: 0px;
+}
+body {
+   background-color: #FEB7C9; height: 1000px;
+}
+#first {
+    height: 500px; width: 400px;  margin-left: 150px; float: left; margin-top: 100px;
+    animation: appear 1.5s ease forwards;
+}
+#hb {
+    height: 550px; width: 400px;  float: left; margin-top: 100px;
+     animation: appear 1.5s ease forwards;
+}
+
+#second {
+    height: 500px; width: 400px; margin-top: 1px;float:left;margin-top: 100px;
+     animation: appear 2s ease forwards;
+}
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(30px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);}}
+
+#happy {
+     font-size: 60px; margin-top: 100px;margin-left: 40px;text-align: center; clear: both;font-family: Georgia, 'Times New Roman', Times, serif;
+}
+#happy2 {
+font-family: 'Georgia', serif;
+ font-size: 22px;
+ font-weight: normal;
+ line-height: 1.6;
+color: #654454;
+text-align: center;
+max-width: 750px;
+margin: 40px auto;
+ padding: 20px 30px;
+letter-spacing: 0.3px;
+}
+/* Адаптация под телефон */
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+    #first {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    #hb {
+        width: 90%;
+        height: auto;
+        float: none;
+        display: block;
+        margin: 15px auto;
+    }
+
+    #happy {
+        width: 90%;
+        max-width: 100%;
+        box-sizing: border-box;
+        font-size: 17px;
+        line-height: 1.6;
+        padding: 15px;
+        margin: 25px auto;
+        text-align: center;
+    }
+
+    #happy h2 {
+        font-size: 25px;
+    }
+
+    #happy h3 {
+        font-size: 20px;
+    }
+}
