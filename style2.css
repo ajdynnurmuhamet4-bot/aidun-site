@@ -74,21 +74,21 @@ letter-spacing: 0.3px;
 
     #first
      { margin-left:0px; margin:0px;
-        width:200px; height:250px
+        width:150px; height:150px
         border-radius: 12px;
 
         animation: appear 1.5s ease forwards;
     }
      #hb
      { margin-left:0px; margin:0px;
-        width:200px; height:250px
+        width:150px; height:150px
         border-radius: 12px;
 
         animation: appear 1.5s ease forwards;
     }
      #second
      { margin-left:0px; margin:0px;
-        width:200px; height:250px
+        width:150px; height:150px
         border-radius: 12px;
 
         animation: appear 1.5s ease forwards;
